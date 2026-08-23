@@ -132,13 +132,16 @@ cd healthcare-agentic-ai
 A. Windows (10/11) - The Robust Way
 
 Open PowerShell as Administrator and run:
+```bash
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
 
 B. Windows Alternative (WinGet)
 
 If you prefer a package manager:
+```bash
 winget install --id astral-sh.uv -e
-
+```
 ⚠ If WinGet is missing: Most modern Windows systems have it. If not, install the "App Installer" from the
 Microsoft Store, or run: Add-AppxPackage -RegisterByFamilyName -MainPackage
 Microsoft.DesktopAppInstaller_8wekyb3d8bbwe
