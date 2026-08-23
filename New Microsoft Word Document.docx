@@ -1,0 +1,11 @@
+--- test swagger command ---
+uv run uvicorn app.main:app --reload
+
+http://127.0.0.1:8000/docs
+
+
+doctor completed 
+next---patient need to test with new code chekc chat gpt 
+
+
+uv run python -c "from app.database.database import SessionLocal; from app.models.users import User; from app.models.patient import Patient; db=SessionLocal(); u=User(name='Direct Test', email='directtest@gmail.com', role='PATIENT'); db.add(u); db.commit(); db.refresh(u); p=Patient(user_id=u.id, age=35, gender='Male', phone='9999999999', address='Guwahati', blood_group='O+'); db.add(p); db.commit(); print('Patient created:', p.id); db.close()"
